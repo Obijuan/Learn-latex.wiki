@@ -62,4 +62,24 @@ Para visualizarlo ejecutamos: `evince Ej01-hello-world.pdf`
 
 Con el script `clean.sh` eliminamos todos los archivos auxiliares
 
+Con el comando `\textit{palabra}` se pone texto en cursiva (itálica). Con el comando `\LaTeX{}` se escribe Latex con letras especiales
+
+* Ejemplo 5:
+
+```latex
+\documentclass{article}
+
+\begin{document}
+
+\LaTeX{} es un \textit{editor} de textos especializado
+
+\end{document}
+```
+
+Este es el resultado (Se ha hecho zoom de la parte de interés)  
+
+![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej05-pdf.png)  
+
+
+
 
