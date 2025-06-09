@@ -115,5 +115,25 @@ de forma muy flexible, todos los aspectos que conforman su formato
 
 ![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej07-pdf.png)  
 
+* Ejemplo 8: Ecuaciones
+
+```latex
+\documentclass{article}
+
+\usepackage{amsfonts}
+
+\begin{document}
+
+La siguiene igualdad es cierta para todo $a,b\in \mathbb{R}$
+\[
+(a+b)^2=a^2+b^2+2ab.
+\]
+
+\end{document}
+```
+
+Resultado:
+
+![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej08-pdf.png)  
 
 
