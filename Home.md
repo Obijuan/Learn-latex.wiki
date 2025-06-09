@@ -98,5 +98,22 @@ Resultado:
 
 ![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej06-pdf.png)  
 
+* Ejemplo 7: Modo texto
+
+```latex
+\documentclass{article}
+
+\begin{document}
+
+\LaTeX{} es un \textit{editor} de documentos que permite modificar, 
+de forma muy flexible, todos los aspectos que conforman su formato
+
+\end{document}
+```
+
+* Resultado:
+
+![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej07-pdf.png)  
+
 
 
