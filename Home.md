@@ -11,3 +11,42 @@ El libro lo he comprado en Amazon, en este enlace:  https://www.amazon.es/dp/849
 
 ## Capítulo 1: Introducción a Latex
 
+El primer ejemplo completo es el **ejemplo 1** (No es del libro, pero está basado en el ejemplo 5)
+
+```latex
+% Esto son comentarios en Latex
+% ------ Primero viene el preámbulo
+
+% Especificamos la clase de documento
+\documentclass{article}
+
+% Cuerpo del texto
+
+\begin{document}
+
+Latex es un editor de texto especializado
+
+\end{document}
+```
+
+Para compilarlo y generar el **pdf**, escribimos este comando: `pdflatex Ej01-hello-world.tex`
+
+```bash
+obijuan@JANEL:~/Develop/Learn-latex/wiki/Libro-latex-con-palabras-clave/Ejemplos$ pdflatex Ej01-hello-world.tex 
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./Ej01-hello-world.tex
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-01-22>
+(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2023/05/17 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size10.clo))
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+No file Ej01-hello-world.aux.
+[1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}] (./Ej01-hello-world.aux)
+ )</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb>
+Output written on Ej01-hello-world.pdf (1 page, 14277 bytes).
+Transcript written on Ej01-hello-world.log.
+obijuan@JANEL:~/Develop/Learn-latex/wiki/Libro-latex-con-palabras-clave/Ejemplos$
+```
