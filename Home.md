@@ -80,6 +80,8 @@ Este es el resultado (Se ha hecho zoom de la parte de interés)
 
 ![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej05-pdf.png)  
 
+* Ejemplo 6: Más pruebas con las cursivas
+
 ```latex
 \documentclass{article}
 
@@ -92,6 +94,8 @@ Este procedimiento es correcto si queremos escribir, por ejemplo, una \textit e 
 
 \end{document}
 ```
+Resultado:
+
 ![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej06-pdf.png)  
 
 
