@@ -60,4 +60,6 @@ Para visualizarlo ejecutamos: `evince Ej01-hello-world.pdf`
 
 ![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej01-pdf.png)  
 
+Con el script `clean.sh` eliminamos todos los archivos auxiliares
+
 
