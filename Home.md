@@ -50,3 +50,14 @@ Output written on Ej01-hello-world.pdf (1 page, 14277 bytes).
 Transcript written on Ej01-hello-world.log.
 obijuan@JANEL:~/Develop/Learn-latex/wiki/Libro-latex-con-palabras-clave/Ejemplos$
 ```
+Se generan 3 archivos nuevos:
+
+* `Ej01-hello-world.aux`
+* `Ej01-hello-world.log`
+* `Ej01-hello-world.pdf`
+
+Para visualizarlo ejecutamos: `evince Ej01-hello-world.pdf`
+
+![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej01-pdf.png)  
+
+
