@@ -244,6 +244,29 @@ electrocardiograma.
 
 ![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej14-pdf.png)  
 
+* Ejemplo 16:
+
+```latex
+\documentclass{article}
+
+% Preámbulo estándard
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+
+\begin{document}
+
+El 71.69% de los ciudadanos ha acudido a votar a las urnas en estas elecciones municipales
+
+El 71.69\% de los ciudadanos ha acudido a votar a las urnas en estas 
+elecciones municipales
+
+\end{document}
+```
+
+* Resultado
+
+![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej16-pdf.png)   
 
 
 
