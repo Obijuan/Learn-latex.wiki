@@ -348,4 +348,6 @@ La separación máxima: $\blacksquare$ \hfill $\blacksquare$
 
 ![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej23-pdf.png)  
 
+🚧 DEBUG 🚧  
+
 
