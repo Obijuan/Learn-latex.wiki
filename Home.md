@@ -268,6 +268,25 @@ elecciones municipales
 
 ![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej16-pdf.png)   
 
+* Ejemplo 19:
 
+```latex
+\documentclass{article}
+
+% Preámbulo estándard
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+
+\begin{document}
+
+<<El profesor dijo: ``Qué gran `invento' es \LaTeX''>>
+
+\end{document}
+```
+
+* Resultado:
+
+![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej19-pdf.png)  
 
 
