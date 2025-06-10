@@ -185,7 +185,38 @@ Hoy, \today, lo he comprendido: \LaTeX{} es un buen editor de textos.
 
 ![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej12-pdf.png)  
 
+## Capítulo 2: El modo texto
 
+* Párrafo: Delimitado por líneas en blanco
+
+* Ejemplo 13
+
+```latex
+\documentclass{article}
+
+% Preámbulo estándard
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+
+\begin{document}
+
+Para                     \LaTeX es indiferente dejar uno o varios espacios  
+en blanco entre dos palabras.
+
+
+
+
+Incluso es lo mismo dejar uno o varas líneas en blanco (al menos uno)  
+para separar puntos y aparte. \par Por último, esta es otra forma de empezar 
+un párrafo
+
+\end{document}
+```
+
+* Resultado:
+
+![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej13-pdf.png)  
 
 
 
