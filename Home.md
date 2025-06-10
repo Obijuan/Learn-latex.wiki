@@ -346,6 +346,6 @@ La separación máxima: $\blacksquare$ \hfill $\blacksquare$
 
 * Resultado:
 
-![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej22-pdf.png)  
+![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej23-pdf.png)  
 
 
