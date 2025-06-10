@@ -291,4 +291,29 @@ elecciones municipales
 
 ### Los guiones
 
+* Ejemplo 21:
+
+```latex
+\documentclass{article}
+
+% Preámbulo estándard
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+
+\begin{document}
+
+--- En este libro, en las páginas 55--63, puedes consultar qué es un 
+documento científico-técnico --- me recomendó el profesor.
+
+\end{document}
+```
+
+* Resultado:
+
+![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej21-pdf.png)  
+
+
+### Las separaciones y distancias
+
 
