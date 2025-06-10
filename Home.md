@@ -138,4 +138,56 @@ Resultado:
 
 # 2025-06-10
 
+## Capítulo 1: Introducción a Latex
+
+A partir de ahora este es el **documento base** que hay que utilizar para escribir en español
+
+* Ejemplo 10
+
+```latex
+\documentclass{article}
+
+% Codificiacion de las fuentes (fonts)
+\usepackage[T1]{fontenc}
+
+% Codificacion de los caracteres del texto: UTF8
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+
+\begin{document}
+
+Esto es una prueba áéíóíñ
+
+\end{document}
+```
+
+* Resultado:
+
+![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej10-pdf.png)  
+
+* Ejemplo 12:
+
+```latex
+\documentclass{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+
+\begin{document}
+
+Hoy, \today, lo he comprendido: \LaTeX{} es un buen editor de textos.
+
+\end{document}
+```
+
+* Resultado:
+
+![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej12-pdf.png)  
+
+
+
+
+
+
 
