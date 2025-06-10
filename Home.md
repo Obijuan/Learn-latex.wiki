@@ -316,4 +316,36 @@ documento científico-técnico --- me recomendó el profesor.
 
 ### Las separaciones y distancias
 
+* Ejemplo 22:
+
+```latex
+\documentclass{article}
+
+% Preámbulo estándard
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+
+% Para incluir el símbolo del cuadrado
+\usepackage{amssymb}
+
+\begin{document}
+
+Una separación de 2ex: $\blacksquare$ \hspace{2ex} $\blacksquare$
+
+Una separación de 1 cm: $\blacksquare$ \hspace{1cm} $\blacksquare$
+
+Una separación de 5 picas: $\blacksquare$ \hspace{5pc} $\blacksquare$
+
+Una separación de 10 picas: $\blacksquare$ \hspace{10pc} $\blacksquare$
+
+La separación máxima: $\blacksquare$ \hfill $\blacksquare$
+
+\end{document}
+```
+
+* Resultado:
+
+![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej22-pdf.png)  
+
 
