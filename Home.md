@@ -410,10 +410,33 @@ de desarrollo científico y tecnológico}. \texttt{De hecho, ciencias como la
 Para **subrayar** y **tachar** hay que usar el paquete **soul**
 
 ```latex
+\documentclass{article}
 
+% Preámbulo estándard
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+
+% Paquete para el surayado y tachado
+\usepackage{soul}
+
+
+\begin{document}
+
+ Como bien afirmó Galileo, las matemáticas constituyen un lenguaje universal.
+ Podríamos decir que no sólo constituyen \underline{la base de todo
+ conocimiento}, sino también de cualquier tipo de desarrollo científico y
+ tecnológico.
+ \textst{Sin embargo} De hecho, ciencias como la filosofía o la 
+ psicología se valen de modelos matemáticos para la resolución de sus
+problemas.
+
+\end{document}
 ```
 
 * Resultado:
+
+![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej31-pdf.png)  
 
 
 
