@@ -477,6 +477,29 @@ conceptos e información que han cambiado la vida de nuestra civilización.
 
 ![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej32-pdf.png)  
 
+* Ejemplo 33:
+
+```latex
+\documentclass{article}
+
+% Preámbulo estándard
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+
+
+\begin{document}
+
+Si {\Huge Huge} no es suficiente, usamos 
+{\fontsize{60}{70}\selectfont fontsize} 
+para escribir con un mayor tamaño.
+
+\end{document}
+```
+
+* Resultado:
+
+![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej33-pdf.png)  
 
 🚧 (DEBUG) 🚧  
 
