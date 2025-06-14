@@ -504,11 +504,30 @@ para escribir con un mayor tamaño.
 * Ejemplo 34: Colores
 
 ```latex
+\documentclass{article}
+
+% Preámbulo estándard
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+
+\usepackage[usenames, dvipsnames]{xcolor}
+
+\begin{document}
+
+La \textcolor{Turquoise}{divulgación de las matemáticas} constituye una vía
+por la que la población de 
+\fcolorbox{black}{Dandelion}{todos los niveles e intereses} puede conocer
+los conceptos e información que han cambiado la vida de nuestra civilización.
+{\color{Red} La divulgación de la ciencia, igual que en su enseñanza,
+corresponde a los \colorbox{Gray}{\textcolor{White}{científicos}}.}
+
+\end{document}
 ```
 
 * Resultado:
 
-
+![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej34-pdf.png)  
 
 🚧 (DEBUG) 🚧  
 
