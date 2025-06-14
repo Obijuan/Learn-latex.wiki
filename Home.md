@@ -354,6 +354,8 @@ La separación máxima: $\blacksquare$ \hfill $\blacksquare$
 
 ### El aspecto del texto
 
+* Ejemplo 24
+
 ```latex
 \documentclass{article}
 
@@ -374,6 +376,10 @@ desarrollo científico y tecnológico}.
 * Resultado: 
 
 ![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej24-pdf.png)  
+
+* Ejemplo 28:
+
+
 
 🚧 (DEBUG) 🚧  
 
