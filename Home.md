@@ -371,7 +371,9 @@ desarrollo científico y tecnológico}.
 \end{document}
 ```
 
-* Resultado: ![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej24-pdf.png)  
+* Resultado: 
+
+![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej24-pdf.png)  
 
 🚧 (DEBUG) 🚧  
 
