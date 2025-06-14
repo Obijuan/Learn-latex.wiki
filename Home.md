@@ -501,6 +501,15 @@ para escribir con un mayor tamaño.
 
 ![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej33-pdf.png)  
 
+* Ejemplo 34: Colores
+
+```latex
+```
+
+* Resultado:
+
+
+
 🚧 (DEBUG) 🚧  
 
 
