@@ -723,6 +723,38 @@ Los comandos son instrucciones de \LaTeX{} que sirven, por ejemplo, para
 
 ![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej49-pdf.png)  
 
+* Ejemplo 50: Tabla con líneas
+
+```latex
+\documentclass{article}
+
+% Preámbulo estándard
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+
+
+\begin{document}
+
+% -- Tabla
+\begin{tabular}{|l||c|r|}
+  %-- lcr: alineacion de cada columna
+  %--  l: left, c: center, r: right
+  \hline
+  Ciudad    & Comarca            & Gentilicio  \\ \hline\hline
+  Alicante  & Campo de Alicante  & Alicantinos \\ \hline
+  Castellón & Plana Alta         & Castellonenses \\ \hline
+  Valencia  & Ciudad de Valencia & Valencianos \\
+  \hline
+\end{tabular}
+
+\end{document}
+```
+
+* Resultado:
+
+![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej50-pdf.png)  
+
 🚧 (DEBUG) 🚧  
 
 
