@@ -529,6 +529,50 @@ corresponde a los \colorbox{Gray}{\textcolor{White}{científicos}}.}
 
 ![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej34-pdf.png)  
 
+# 2025-06-15
+
+## Capítulo 2: El modo texto
+
+### El aspecto del texto
+
+* Ejemplo 36: Sangrado, interlineado y distancia entre párrafos
+
+```latex
+\documentclass{article}
+
+% Preámbulo estándard
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+
+% Establecer el indentado de la primera línea
+% de cada párrafo
+\parindent=2cm
+
+% Establecer la separación entre párrafos
+\parskip=3em
+
+% Establecer la separación entre líneas
+\renewcommand{\baselinestretch}{1.5}
+
+\begin{document}
+
+El campus de la Universidad de Alicante, con una extensión de alrededor 
+de un millón de metros cuadrados, reúne una serie de características que 
+hacen de él uno de los mejores de Europa.
+
+La sensación de espacio salpicado de zonas verdes ajardinadas inunda  
+al visitante ofreciendo una perspectiva abierta acorde a la actividad 
+docente e investigadora realizada en el interior de los edificios que 
+lo conforman
+
+\end{document}
+```
+
+* Este es el resultado:
+
+![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej36-pdf.png)  
+
 🚧 (DEBUG) 🚧  
 
 
