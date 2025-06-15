@@ -665,7 +665,33 @@ Los comandos son instrucciones de \LaTeX{} que sirven, por ejemplo, para
 
 ![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej41-pdf.png)  
 
+* Ejemplo 45: Listas enumeradas
 
+```latex
+\documentclass{article}
+
+% Preámbulo estándard
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+
+\usepackage{amssymb}
+
+\begin{document}
+
+Los comandos son instrucciones de \LaTeX{} que sirven, por ejemplo, para
+\begin{enumerate} 
+\item destacar en cursiva (o negrita) una secuencia de caracteres.
+\item insertar distancias verticales (u horizontales).
+\item incluir imágenes.
+\end{enumerate}
+
+\end{document}
+```
+
+* Resultado:
+
+![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej45-pdf.png)  
 
 🚧 (DEBUG) 🚧  
 
