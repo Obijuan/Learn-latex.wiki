@@ -612,6 +612,33 @@ civilización
 
 ![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej38-pdf.png)  
 
+* Ejemplo 39: Listas no numeradas
+
+```latex
+\documentclass{article}
+
+% Preámbulo estándard
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+
+\begin{document}
+
+Los comandos son instrucciones de \LaTeX{} que sirven, por ejemplo, para
+\begin{itemize} \itemsep=10pt
+\item destacar en cursiva (o negrita) una secuencia de caracteres.
+\item insertar distancias verticales (u horizontales).
+\item incluir imágenes.
+\end{itemize}
+
+\end{document}
+```
+
+* Resultado:
+
+![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej39-pdf.png)  
+
+
 
 🚧 (DEBUG) 🚧  
 
