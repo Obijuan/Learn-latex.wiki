@@ -638,6 +638,33 @@ Los comandos son instrucciones de \LaTeX{} que sirven, por ejemplo, para
 
 ![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej39-pdf.png)  
 
+* Ejemplo 41: Cambiando los símbolos de las listas
+
+```latex
+\documentclass{article}
+
+% Preámbulo estándard
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+
+\usepackage{amssymb}
+
+\begin{document}
+
+Los comandos son instrucciones de \LaTeX{} que sirven, por ejemplo, para
+\begin{itemize} 
+\item[$\checkmark$] destacar en cursiva (o negrita) una secuencia de caracteres.
+\item[$\blacksquare$] insertar distancias verticales (u horizontales).
+\item[$\vartriangleright$] incluir imágenes.
+\end{itemize}
+
+\end{document}
+```
+* Resultado:
+
+![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej41-pdf.png)  
+
 
 
 🚧 (DEBUG) 🚧  
