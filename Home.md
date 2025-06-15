@@ -573,6 +573,46 @@ lo conforman
 
 ![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej36-pdf.png)  
 
+* Ejemplo 38: Alineación del texto
+
+```latex
+\documentclass{article}
+
+% Preámbulo estándard
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+
+\begin{document}
+
+% -- Párrafo centrado
+\begin{center}
+    La divulgación de las matemáticas
+\end{center}
+
+% -- Párrafo justificado a la derecha
+\begin{flushright}
+    \textit{Las matemáticas son el lenguaje \\
+    con el que Dios ha escrito el universo. \\
+    Galileo}
+\end{flushright}
+
+% -- Párrafo justificado a la izquierda
+\begin{flushleft}
+    La divulgación de las matemáticas constituye una vía por la que
+la población de todos los niveles e intereses puede conocer los 
+conceptos e información que han cambiado la vida de nuestra 
+civilización
+\end{flushleft}
+
+\end{document}
+```
+
+* Resultado:
+
+![](https://github.com/Obijuan/Learn-latex/blob/main/wiki/Libro-latex-con-palabras-clave/Images/Ej38-pdf.png)  
+
+
 🚧 (DEBUG) 🚧  
 
 
